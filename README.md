@@ -13,7 +13,7 @@
 
 **Connecting marketing, technology, and entrepreneurship to build stronger digital brands.**
 
-📍 Based in Bangladesh &nbsp; | &nbsp; 🌍 Global outlook
+📍 Based in Dhaka, Bangladesh &nbsp; | &nbsp; 🌍 Global outlook
 
 [![Personal Website](https://img.shields.io/badge/Personal%20Website-arifulhaq.tech-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://arifulhaq.tech)
 [![SocialRez](https://img.shields.io/badge/Founder-SocialRez-0F172A?style=for-the-badge&logo=googleanalytics&logoColor=white)](https://socialrez.com)
@@ -42,7 +42,7 @@ I am the **Founder of [SocialRez](https://socialrez.com)** and am professionally
 
 | Initiative | My involvement | Focus |
 | --- | --- | --- |
-| **[SocialRez](https://socialrez.com)** | Founder | Social media marketing, digital visibility, and online brand growth |
+| **[SocialRez](https://www.socialrez.com)** | Founder | Social media marketing, digital visibility, and online brand growth |
 | **NEXTZEN IT LTD** | Professional association | Digital business and technology initiatives |
 | **[arifulhaq.tech](https://arifulhaq.tech)** | Personal brand website — in development | Portfolio, insights, professional work, and thought leadership |
 
@@ -62,6 +62,9 @@ I am the **Founder of [SocialRez](https://socialrez.com)** and am professionally
 **Daffodil International University**
 
 - **MBA** — Management Information Systems (MIS)
+
+**Presidency University**
+
 - **BBA** — Finance
 
 ## 🔭 What I'm Working Toward
@@ -73,7 +76,7 @@ I am the **Founder of [SocialRez](https://socialrez.com)** and am professionally
 
 ## 🤝 Let's Connect
 
-I'm interested in conversations and collaborations involving **SEO, digital marketing, brand growth, entrepreneurship, and web technology**.
+I'm interested in conversations and collaborations involving **SEO, digital marketing, Web development, brand growth, entrepreneurship, and web technology**.
 
 🌐 **Personal website:** [arifulhaq.tech](https://arifulhaq.tech)  
 🚀 **Business:** [SocialRez](https://socialrez.com)
